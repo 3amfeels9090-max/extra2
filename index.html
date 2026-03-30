@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- VIDEO -->
+    <video autoplay muted loop playsinline>
+        <source src="Flow_202603192109.mp4" type="video/mp4">
+    </video>
+
+    <!-- OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- AUDIO (No autoplay as per requirements) -->
+    <audio id="bgMusic">
+        <source src="audio.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- CONTENT -->
+    <div class="content">
+        <button id="triggerBtn" class="trigger-btn">click to open music player to listen to a melodious voice</button>
+        <button class="secondary-btn" onclick="goNext()">click here if you are the birthday girl 💖</button>
+    </div>
+
+    <!-- MUSIC PLAYER UI -->
+    <div class="music-player" id="musicPlayer">
+        <div class="player-top">
+            <img src="image.png" alt="Cover" class="cover-image">
+            <div class="song-info">
+                <div class="song-title">so easy</div>
+                <div class="artist-name">Simran</div>
+            </div>
+            <div class="playing-icon">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <div class="player-middle">
+            <span id="currentTime" class="time">0:00</span>
+            <div class="progress-container">
+                <input type="range" id="progressBar" value="0" min="0" max="100">
+            </div>
+            <span id="remainingTime" class="time right">-0:00</span>
+        </div>
+
+        <div class="player-bottom">
+            <button class="control-btn" id="prevBtn" title="Previous">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
+                </svg>
+            </button>
+            <button class="control-btn play-btn" id="playBtn" title="Play">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z" />
+                </svg>
+            </button>
+            <button class="control-btn" id="nextBtn" title="Next">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+        function goNext() {
+            window.location.href = "page2.html";
+        }
+    </script>
+
+</body>
+
+</html>
